@@ -1,0 +1,10 @@
+*
+!*/
+!*.cpp
+!*.h
+!*.hpp
+!*.md
+!.gitignore
+
+.DS_Store
+.vscode/
